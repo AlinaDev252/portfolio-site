@@ -130,11 +130,10 @@ const contacts = [
   </Section>
 
   <Section id="contact" title="Contact">
-    <p data-reveal class="max-w-xl text-lg leading-relaxed text-pretty">I like hearing about other people's stores, the checkout most of all.</p>
-    <p data-reveal style="--i: 1" class="mt-6">
+    <p data-reveal>
       <a href={`mailto:${site.email}`} class="link font-display text-2xl break-all text-heading sm:text-3xl dark:text-night-heading">{site.email}</a>
     </p>
-    <ul data-reveal style="--i: 2" class="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-medium text-heading dark:text-night-heading">
+    <ul data-reveal style="--i: 1" class="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-medium text-heading dark:text-night-heading">
       {contacts.map((c) => (
         <li><a href={c.href} target={c.download ? undefined : '_blank'} rel={c.download ? undefined : 'noopener'} download={c.download} class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-['']">{c.label}{!c.download && <span class="sr-only"> (opens in a new tab)</span>}</a></li>
       ))}
