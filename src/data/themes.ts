@@ -45,8 +45,8 @@ export const storeThemes: StoreTheme[] = [
     slides: slidesFor('catalogue', 'Tech store theme'),
   },
   {
-    title: 'Built to feel calm',
-    body: '9 homepage sections, motion kept subtle, a product page made for swiping.',
+    title: 'Made for phones',
+    body: '9 homepage sections and a product page you swipe through.',
     name: 'Home store theme',
     slides: slidesFor('calm', 'Home store theme'),
   },

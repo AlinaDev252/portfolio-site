@@ -88,10 +88,10 @@
     border-radius: 4px;
   }
   .dark :focus-visible {
-    outline-color: var(--color-accent-bright);
+    outline-color: var(--color-night-text);
   }
   .band :focus-visible {
-    outline-color: var(--color-accent-soft);
+    outline-color: var(--color-night-text);
   }
   :root {
     --link-line: var(--color-line);
@@ -100,7 +100,7 @@
     --link-line: var(--color-night-line);
   }
   ::selection {
-    background: var(--color-accent-soft);
+    background: var(--color-line);
     color: var(--color-ink);
   }
   @media (prefers-reduced-motion: reduce) {

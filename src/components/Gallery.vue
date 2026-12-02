@@ -214,7 +214,7 @@ onBeforeUnmount(() => {
           :key="i"
           type="button"
           class="shrink-0 rounded-full border px-4 py-1.5 text-sm font-medium whitespace-nowrap transition-colors"
-          :class="active === i ? 'border-accent bg-accent text-white dark:border-accent-bright dark:bg-accent-bright dark:text-ink' : 'border-hairline text-muted hover:border-line hover:text-heading dark:border-night-hairline dark:text-night-muted dark:hover:border-night-line dark:hover:text-night-heading'"
+          :class="active === i ? 'border-accent bg-accent text-white dark:border-night-text dark:bg-night-text dark:text-ink' : 'border-hairline text-muted hover:border-line hover:text-heading dark:border-night-hairline dark:text-night-muted dark:hover:border-night-line dark:hover:text-night-heading'"
           :aria-current="active === i ? 'true' : undefined"
           @click="goTo(i)"
         >
@@ -231,7 +231,7 @@ onBeforeUnmount(() => {
           v-for="option in (['desktop', 'mobile'] as const)"
           :key="option"
           type="button"
-          class="rounded-full px-4 py-1.5 capitalize transition-colors aria-pressed:bg-accent aria-pressed:text-white dark:aria-pressed:bg-accent-bright dark:aria-pressed:text-ink"
+          class="rounded-full px-4 py-1.5 capitalize transition-colors aria-pressed:bg-accent aria-pressed:text-white dark:aria-pressed:bg-night-text dark:aria-pressed:text-ink"
           :aria-pressed="view === option"
           @click="view = option"
         >
@@ -332,7 +332,7 @@ onBeforeUnmount(() => {
         >
           <span
             class="block h-2 rounded-full transition-colors"
-            :class="active === i ? 'w-5 bg-accent dark:bg-accent-bright' : 'w-2 bg-muted group-hover:bg-heading dark:bg-night-muted dark:group-hover:bg-night-heading'"
+            :class="active === i ? 'w-5 bg-accent dark:bg-night-text' : 'w-2 bg-muted group-hover:bg-heading dark:bg-night-muted dark:group-hover:bg-night-heading'"
           ></span>
         </button>
       </div>
