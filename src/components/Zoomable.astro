@@ -8,9 +8,8 @@ interface Props {
   mobileImage?: ImageMetadata;
   alt: string;
   label: string;
-  dark?: boolean;
 }
-const { id, image, mobileImage, alt, label, dark = false } = Astro.props;
+const { id, image, mobileImage, alt, label } = Astro.props;
 const full = await getImage({ src: image, width: Math.min(image.width, 1920) });
 const mobileSrcset = mobileImage && (await getImage({ src: mobileImage, widths: [400, 640, mobileImage.width] })).srcSet.attribute;
 ---
@@ -18,10 +17,7 @@ const mobileSrcset = mobileImage && (await getImage({ src: mobileImage, widths: 
   type="button"
   data-zoom={id}
   aria-label={`Enlarge: ${label}`}
-  class:list={[
-    'group relative block w-full cursor-zoom-in overflow-hidden rounded-xl border focus-visible:outline-2 focus-visible:outline-offset-4',
-    dark ? 'border-band-hairline dark:border-band-night-hairline' : 'border-hairline dark:border-night-hairline',
-  ]}
+  class="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl border border-hairline focus-visible:outline-2 focus-visible:outline-offset-4 dark:border-night-hairline"
 >
   <picture class="block">
     {mobileImage && <source media="(max-width: 639px)" srcset={mobileSrcset} sizes="calc(100vw - 2rem)" width={mobileImage.width} height={mobileImage.height} />}

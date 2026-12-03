@@ -25,6 +25,8 @@
   --color-accent-deep: #474e5f;
   --color-accent-bright: #9fb2ec;
   --color-accent-soft: #bccaf3;
+  --color-warn: #b4443a;
+  --color-warn-soft: #f2a7a0;
   --color-ink: #1e1d1c;
   --color-night-surface: #292725;
   --color-night-text: #e4dedd;
@@ -32,16 +34,8 @@
   --color-night-muted: #b0a8a6;
   --color-night-hairline: #3a3634;
   --color-night-line: #6b6462;
-  --color-band: #3a4050;
-  --color-band-night: #2c3242;
-  --color-band-heading: #ffffff;
-  --color-band-text: #e2e5ee;
-  --color-band-muted: #bcc3d4;
-  --color-band-hairline: #525a6e;
-  --color-band-night-hairline: #434b5f;
   --shadow-lift: 0 18px 32px -20px rgb(71 78 95 / 0.5);
   --shadow-lift-night: 0 18px 32px -18px rgb(0 0 0 / 0.7);
-  --shadow-lift-band: 0 22px 36px -18px rgb(10 12 20 / 0.7);
   --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
   --animate-rise: rise 600ms var(--ease-soft) both;
   --animate-settle: settle 800ms var(--ease-soft) both;
@@ -88,9 +82,6 @@
     border-radius: 4px;
   }
   .dark :focus-visible {
-    outline-color: var(--color-night-text);
-  }
-  .band :focus-visible {
     outline-color: var(--color-night-text);
   }
   :root {
