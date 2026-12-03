@@ -1,7 +1,7 @@
 ---
 title: Verdel
-summary: A Shopify theme on Dawn for a made-up supplement brand, with a formula quiz and a bundle discount built as a Shopify Function.
-stack: [Shopify, Liquid, JavaScript, Shopify Functions]
+summary: A Dawn theme for a made-up supplement brand. A quiz picks the formulas, a Shopify Function discounts the bundle, and a checkout extension offers the second formula.
+stack: [Shopify, Liquid, JavaScript, Shopify Functions, Checkout UI extensions]
 status: live
 repoUrl: https://github.com/AlinaDev252/verdel-theme
 order: 2

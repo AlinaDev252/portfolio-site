@@ -8,7 +8,7 @@ Six years of front-end, four of them at Marbill Technologies on a live e-commerc
 
 - [Selected work](https://alina-goiea.com/#work): Four principles applied on every page (let people finish typing; the price you see is the price you pay; swipe instead of arrows; fix it once, for every site), each shown through real work
 - [Store themes](https://alina-goiea.com/#themes): Two of the 10+ store themes, a tech store built for big catalogues and a home store made for phones, both in Twig, Bootstrap 5 and JavaScript
-- [Personal projects](https://alina-goiea.com/#projects): A hand-coded CV site (live), Verdel, a Shopify theme built on Dawn with a formula quiz and a bundle discount (code on GitHub), and a B2B tier pricing section for Dawn that shows volume price breaks to trade buyers only (code on GitHub)
+- [Personal projects](https://alina-goiea.com/#projects): A hand-coded CV site (live), Verdel, a Dawn theme where a quiz picks the formulas, a Shopify Function discounts the bundle and a checkout extension offers the second formula (code on GitHub), and a wholesale tiers app that gives wholesale-tagged customers volume discounts on a basic plan, with the tiers edited on the discount page and shown on the product page (code on GitHub)
 
 ## About
 
