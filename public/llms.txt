@@ -13,7 +13,7 @@ Six years of front-end, four of them at Marbill Technologies on a live e-commerc
 ## About
 
 - [About](https://alina-goiea.com/#about): Building the pages where people decide to buy, and working closely with marketing to ship them
-- [Experience](https://alina-goiea.com/#experience): Front-end developer at Marbill Technologies (Jun 2022 to present), freelance and self-directed projects (Jan 2020 to May 2022), operations manager at Azelis Romania (Feb 2011 to Dec 2019)
+- [Experience](https://alina-goiea.com/#experience): Front-end developer at Marbill Technologies (Jun 2022 to present), freelance and self-directed projects (Jan 2020 to May 2022), operations manager and Microsoft Dynamics AX key user at Azelis Romania (Feb 2011 to Dec 2019)
 - [Skills](https://alina-goiea.com/#skills): HTML5, CSS3, Tailwind CSS, Bootstrap 5, JavaScript (ES6+), Twig, Vue 3, HTML email, Shopify Liquid and Online Store 2.0, accessibility, Core Web Vitals and technical SEO
 - [Full CV](https://cv.alina-goiea.com/): Experience in detail, education and certifications
 - [CV (PDF)](https://alina-goiea.com/Alina_Goiea_Frontend_Developer.pdf): Downloadable CV in English
