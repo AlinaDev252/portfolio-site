@@ -22,7 +22,7 @@ export const site = {
     {
       dates: '2020–2022',
       title: 'Learned front-end',
-      text: 'Taught myself, then built Vue apps',
+      text: 'Taught myself, then built and shipped Vue 3 apps with Firebase as a freelancer',
     },
     {
       dates: '2022–now',
