@@ -2,7 +2,7 @@
 
 > Front-end developer for e-commerce. Builds storefront themes, landing pages and checkout flows in JavaScript, Twig and Shopify Liquid. Based in Málaga, Spain, working remotely on CET.
 
-Six years of front-end, four of them at Marbill Technologies on a live e-commerce platform: storefront themes, campaign pages and checkouts that real shoppers use every day. 10+ store themes and 100+ landing pages shipped, in a team of four front-end developers working side by side with the PHP back-end team. Brands in the work samples stay hidden under NDA.
+Six years of front-end, four of them at Marbill Technologies on a live e-commerce platform: storefront themes, campaign pages and checkouts that real shoppers use every day. Fixes the bugs that cost stores sales: logins that break after cookie consent, prices that change at checkout, forms that block payment. Fixes them once, in shared code, so every site gets the fix. Built 10+ store themes, works on the code that runs 100+, and shipped 100+ landing pages in a team of four front-end developers working side by side with the PHP back-end team. Brands in the work samples stay hidden under NDA.
 
 ## Work
 
