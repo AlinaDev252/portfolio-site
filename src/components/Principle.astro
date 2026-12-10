@@ -20,7 +20,7 @@ const number = String(index + 1).padStart(2, '0');
       <p class="text-[0.9375rem] leading-relaxed font-medium text-pretty text-heading dark:text-night-heading">{result}</p>
     </div>
   </div>
-  <div data-reveal style="--i: 1" class="mt-8">
+  {visual !== 'text' && <div data-reveal style="--i: 1" class="mt-8">
     {image ? (
       <Zoomable id={`zoom-${number}`} image={image} mobileImage={mobileImage} alt={imageAlt ?? ''} label={imageAlt ?? title} />
     ) : visual === 'diagram' ? (
@@ -30,5 +30,5 @@ const number = String(index + 1).padStart(2, '0');
         <span class="text-sm text-muted dark:text-night-muted">Screenshot coming</span>
       </div>
     )}
-  </div>
+  </div>}
 </article>

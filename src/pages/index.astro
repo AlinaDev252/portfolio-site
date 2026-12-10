@@ -36,12 +36,6 @@ const themeGalleries = await Promise.all(
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 
-const jobs = [
-  { dates: 'Jun 2022 – Present', title: 'Front-end developer', company: 'Marbill Technologies', place: 'Marbella' },
-  { dates: 'Jan 2020 – May 2022', title: 'Freelance / self-directed projects', place: 'Bucharest' },
-  { dates: 'Feb 2011 – Dec 2019', title: 'Operations manager & Microsoft Dynamics AX key user', company: 'Azelis Romania', place: 'Bucharest' },
-];
-
 const skills = [
   { label: 'Front-end', value: 'HTML5, CSS3, Tailwind CSS, Bootstrap 5, JavaScript (ES6+), Twig (PHP templating, Liquid-style), Vue 3, responsive design, HTML email' },
   { label: 'Shopify', value: 'Liquid, Online Store 2.0 sections and blocks, metafields, Shopify Functions, checkout UI extensions, admin UI extensions, theme app extensions, Admin GraphQL API, Shopify CLI' },
@@ -62,7 +56,7 @@ const contacts = [
   <Facts />
 
   <Section id="work" title="Selected work">
-    <p data-reveal class="max-w-xl text-pretty text-muted dark:text-night-muted">Four things I care about on every page, and the work that shows it. Brands stay hidden under NDA.</p>
+    <p data-reveal class="max-w-xl text-pretty text-muted dark:text-night-muted">Seven things I care about on every page, and the work that shows it. Brands stay hidden under NDA.</p>
     <div class="mt-12 divide-y divide-hairline dark:divide-night-hairline">
       {principles.map((principle, i) => <Principle principle={principle} index={i} />)}
     </div>
@@ -88,11 +82,12 @@ const contacts = [
   </Section>
 
   <Section id="projects" title="Personal projects">
-    <p data-reveal class="max-w-xl text-pretty text-muted dark:text-night-muted">My own Shopify builds, and the site my CV lives on.</p>
-    <div class="mt-8 grid gap-5 lg:grid-cols-3">
+    <p data-reveal class="max-w-xl text-pretty text-muted dark:text-night-muted">My own Shopify builds.</p>
+    <div class="mt-8 grid gap-5 lg:grid-cols-2">
       {projects.map((entry, i) => <ProjectCard entry={entry} index={i} />)}
     </div>
-    <p data-reveal class="mt-8"><a href={site.github} target="_blank" rel="noopener" class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] text-sm font-medium text-heading dark:text-night-heading">More on GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
+    <p data-reveal class="mt-8 text-sm text-muted dark:text-night-muted">This site and <a href="https://cv.alina-goiea.com/" target="_blank" rel="noopener" class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] font-medium text-heading dark:text-night-heading">my CV<span class="sr-only"> (opens in a new tab)</span></a> are hand-coded.</p>
+    <p data-reveal class="mt-4"><a href={site.github} target="_blank" rel="noopener" class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] text-sm font-medium text-heading dark:text-night-heading">More on GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
   </Section>
 
   <Section id="about" title="About">
@@ -103,19 +98,6 @@ const contacts = [
         <p data-reveal style="--i: 2">What I like most about e-commerce is how quickly you see the result. Make the checkout faster or a campaign page clearer, and it shows up in the numbers almost right away. That's also why I like working closely with marketing. I'm usually the one who turns their ideas into pages we can ship, and then we both find out what worked.</p>
       </div>
     </div>
-  </Section>
-
-  <Section id="experience" title="Experience">
-    <ol class="divide-y divide-hairline border-y border-hairline dark:divide-night-hairline dark:border-night-hairline">
-      {jobs.map((job) => (
-        <li data-reveal class="grid gap-1 py-4 lg:grid-cols-[10.5rem_minmax(0,1fr)_auto] lg:items-baseline lg:gap-6">
-          <p class="text-sm text-muted tabular-nums dark:text-night-muted">{job.dates}<span class="lg:hidden"> · {job.place}</span></p>
-          <h3 class="font-semibold text-heading dark:text-night-heading">{job.title}{job.company && <span class="font-normal text-muted dark:text-night-muted"> · {job.company}</span>}</h3>
-          <p class="hidden text-sm text-muted lg:block dark:text-night-muted">{job.place}</p>
-        </li>
-      ))}
-    </ol>
-    <p data-reveal class="mt-10"><a href="https://cv.alina-goiea.com/" target="_blank" rel="noopener" class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] text-sm font-medium text-heading dark:text-night-heading">Full CV with education and certifications<span class="sr-only"> (opens in a new tab)</span></a></p>
   </Section>
 
   <Section id="skills" title="Skills">
@@ -133,7 +115,8 @@ const contacts = [
     <p data-reveal>
       <a href={`mailto:${site.email}`} class="link font-display text-2xl break-all text-heading sm:text-3xl dark:text-night-heading">{site.email}</a>
     </p>
-    <ul data-reveal style="--i: 1" class="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-medium text-heading dark:text-night-heading">
+    <p data-reveal style="--i: 1" class="mt-4 text-sm text-muted dark:text-night-muted">Based in Málaga, Spain. Working remotely, CET.</p>
+    <ul data-reveal style="--i: 2" class="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-medium text-heading dark:text-night-heading">
       {contacts.map((c) => (
         <li><a href={c.href} target={c.download ? undefined : '_blank'} rel={c.download ? undefined : 'noopener'} download={c.download} class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-['']">{c.label}{!c.download && <span class="sr-only"> (opens in a new tab)</span>}</a></li>
       ))}

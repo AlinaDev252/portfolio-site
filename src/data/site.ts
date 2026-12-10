@@ -9,30 +9,25 @@ export const site = {
   cv: 'Alina_Goiea_Frontend_Developer.pdf',
   ogImage: 'og-image.png',
   hero: {
-    headline: 'I build online stores, from the homepage to the checkout.',
+    headline: 'I spent nine years on the operations side of orders. Now I build the pages that create them.',
     intro:
       'Six years of front-end, four of them on a live e-commerce platform: storefront themes, campaign pages and checkouts that real shoppers use every day.',
   },
-  facts: [
+  career: [
     {
-      label: 'Now',
+      dates: '2011–2019',
+      title: 'Operations manager',
+      text: 'Led customer service and the ERP rollout at Azelis',
+    },
+    {
+      dates: '2020–2022',
+      title: 'Learned front-end',
+      text: 'Taught myself, then built Vue apps',
+    },
+    {
+      dates: '2022–now',
       title: 'Front-end developer',
-      text: 'At Marbill since 2022',
-    },
-    {
-      label: 'Shipped',
-      title: '10+ store themes',
-      text: 'Plus 100+ landing pages',
-    },
-    {
-      label: 'Works in',
-      title: 'Twig & JavaScript',
-      text: 'Shopify Liquid on the side',
-    },
-    {
-      label: 'Based in',
-      title: 'Málaga, Spain',
-      text: 'Works remotely, CET',
+      text: 'Store themes, 100+ campaign pages and checkouts at Marbill',
     },
   ],
 };

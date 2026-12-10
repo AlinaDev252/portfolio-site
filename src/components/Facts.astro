@@ -1,14 +1,17 @@
 ---
 import { site } from '../data/site';
 ---
-<section aria-label="At a glance" class="mx-auto max-w-5xl px-4 sm:px-6">
-  <dl class="grid grid-cols-2 gap-x-6 gap-y-8 border-t border-hairline pt-8 pb-16 sm:pb-20 lg:grid-cols-4 dark:border-night-hairline">
-    {site.facts.map((fact, i) => (
-      <div data-reveal style={`--i: ${i}`} class="min-w-0">
-        <dt class="text-xs font-semibold tracking-wide text-muted uppercase dark:text-night-muted">{fact.label}</dt>
-        <dd class="mt-2 font-display text-xl font-medium text-heading dark:text-night-heading">{fact.title}</dd>
-        <dd class="mt-1.5 text-pretty text-sm leading-relaxed text-muted dark:text-night-muted">{fact.text}</dd>
-      </div>
-    ))}
-  </dl>
+<section aria-label="Career so far" class="mx-auto max-w-5xl px-4 sm:px-6">
+  <div class="border-t border-hairline pt-8 pb-16 sm:pb-20 dark:border-night-hairline">
+    <ol class="grid gap-8 sm:grid-cols-3 sm:gap-6">
+      {site.career.map((step, i) => (
+        <li data-reveal style={`--i: ${i}`} class="min-w-0">
+          <p class="text-sm text-muted tabular-nums dark:text-night-muted">{step.dates}</p>
+          <p class="mt-2 font-display text-xl font-medium text-heading dark:text-night-heading">{step.title}</p>
+          <p class="mt-1.5 text-pretty text-sm leading-relaxed text-muted dark:text-night-muted">{step.text}</p>
+        </li>
+      ))}
+    </ol>
+    <p data-reveal class="mt-8"><a href="https://cv.alina-goiea.com/" target="_blank" rel="noopener" class="link relative after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] text-sm font-medium text-heading dark:text-night-heading">Full CV with education and certifications<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
 </section>
